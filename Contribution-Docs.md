@@ -16,19 +16,35 @@ In order to make a substantial contribution to the project, we ask that you have
 5. run cmd "npm start"
 6. Confirm website comes up
 
-## How to File a Bug report
-If you've noticed a bug or have a question search the issue tracker and see if someone else in the community has created a ticket and if not go ahead and create one!
+
+## Types of Contributions we are looking for
+
+### How to File a Bug report
+If you've noticed a bug within the master branch search the issue tracker and see if someone else in the community has created a ticket and if not go ahead and create one! Use the below properties when opening an issue.
+Tag: Bug
+Project: Meet My Types Open So
+Comment: within issue body please include detailed steps for how to reproduce bug.
 
 If this is an issue you believe you can fix the fork the repo and create a branch with a descriptive name. See below example
 > git checkout -b 325-add-new format-on-read-me
 
-## Types of Contributions we are looking for
+### Format change requests: Is our code missing documentation? help us by adding a few comments that explain what's going on. Open an issue with the below properties.
+Tag: Documentation 
+project: Meet My Types Open Source Contribution
+Comment: Please include the title of what document and a snippet of what should be changed along with a suggestion of what it should be to be more clear.
 
-Format change requests: Is our code missing documentation? help us by adding a few comments that explain what's going on.
 
-New Feature additions: See a feature you think that would be cool and there is no user story out there? Submit an issue report subject with [NEW FEATURE] and explain how we can help our user base.
+### Security enhancements: Are we making ourselves vulnerable somewhere? Let us know by opening an issue! Use the below properties when opening the issue
+Tag: Security Issue
+Project: Meet My Types MVP Development Team
 
-Security enhancements: Are we making ourselves vulnerable somewhere? Let us know by opening an issue!
+### Questions?
+if you have any questions about contributing please feel free to open an issue with the below issue properties
+Tag: Question
+Project: Meet My Types Open Source Contribution
 
-## Questions?
-if you have any questions about contributing please feel free to email us at zach@zcodesolutions.com
+
+### Help Wanted (reserved for Dev Team)
+Feeling confident with a resume to back it up and want to help out? Look out for this Tag opened by one of the members on our Dev team and email me here (zach@zcodesolutions.com) with the subject [HELPING WITH MEETMYTYPES PROJECT] and let me know how you can help. We are always looking for code reviewers :). 
+
+Please note if an issue is opened without following the above guidelines or if it's misplaced then your issue will be closed until the proper format is followed.
